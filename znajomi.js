@@ -59,7 +59,7 @@ const zaproszenia = document.getElementById("zaproszenia");
 					przycisk.textContent = "Wyślij plik";
 					przycisk.onclick = () => {
 				   	const plik = document.getElementById("p2p-plik").files[0];
-				    if (plik) wyslijPlik(loginZnajomego, plik);
+				    if (plik) wyslijPlik(znajomy, plik);
 					};
 
 
