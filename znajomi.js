@@ -54,9 +54,16 @@ const zaproszenia = document.getElementById("zaproszenia");
 					btn.textContent = "Usuń znajomego";
 					btn.onclick = () => usunZaproszenie(znajomy);
 					btn.classList.add("btn-small", "btn-remove");
+					const przycisk = document.createElement("button");
+					przycisk.textContent = "Wyślij plik";
+					przycisk.onclick = () => {
+				   	const plik = document.getElementById("p2p-plik").files[0];
+				    if (plik) wyslijPlik(loginZnajomego, plik);
+					};
 
 
 					li.appendChild(btn);
+					li.appendChild(przycisk)
 					znajomi.appendChild(li);
 				 });
 
