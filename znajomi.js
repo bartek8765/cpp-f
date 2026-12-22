@@ -12,6 +12,7 @@
 	    	if(login && pass){
           document.getElementById("result").innerText = "Zalogowano jako: " + login;
 				wyswietl_znajomych();
+				startP2P(login);
         }
         else{
           document.getElementById("result").innerText = "Zaloguj się, aby wyświetlić znajomych";
